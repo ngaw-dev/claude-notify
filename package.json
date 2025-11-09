@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.20.1",
+    "dotenv": "^17.2.3"
+  },
+  "name": "local-llm",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Amol Wankhede <amolsw.nz@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.38.0",
+    "eslint": "^9.38.0"
+  }
+}
